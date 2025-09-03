@@ -82,11 +82,6 @@ namespace FoodPlannerBot.Helpers
 
             buttons.Add(new[]
             {
-                InlineKeyboardButton.WithCallbackData("➕ Добавить прием", "add_new_meal")
-            });
-
-            buttons.Add(new[]
-            {
                 InlineKeyboardButton.WithCallbackData("◀️ Назад", "back_to_meals_list")
             });
 
